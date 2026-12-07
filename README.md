@@ -6,7 +6,7 @@
 
 Building practical AI applications with RAG, multi-agent workflows, machine learning and Python APIs.
 
-[Portfolio](https://portfolio-sandy-gamma-44.vercel.app) · [GitHub](https://github.com/Arjun1443) · [LinkedIn](https://www.linkedin.com/in/nagaanweeshreddy/)
+[Portfolio](https://naga-anweesh-portfolio-naga-anwesh-reddys-projects.vercel.app) · [GitHub](https://github.com/Arjun1443) · [LinkedIn](https://www.linkedin.com/in/nagaanweeshreddy/)
 
 </div>
 
@@ -106,4 +106,4 @@ A research pipeline combining a FastAPI backend, Streamlit dashboard, Apify sour
 - **Email:** nreddyjanga@gmail.com
 - **GitHub:** https://github.com/Arjun1443
 - **LeetCode:** https://leetcode.com/u/Naga_Anweesh_Reddy/
-- **Portfolio:** https://portfolio-sandy-gamma-44.vercel.app/
+- **Portfolio:** https://naga-anweesh-portfolio-naga-anwesh-reddys-projects.vercel.app/
