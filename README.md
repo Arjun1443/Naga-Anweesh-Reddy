@@ -1,12 +1,12 @@
 <div align="center">
 
-# Naga Anweesh Reddy
+# Naga Anwesh Reddy Janga
 
-### AI Developer · Python & Machine Learning Trainer
+### AI Engineer · Full-Stack GenAI Developer · Python & ML Technical Trainer
 
-Building practical AI applications with retrieval, agent workflows, and Python APIs.
+Building practical AI applications with RAG, multi-agent workflows, machine learning and Python APIs.
 
-[Explore my projects](https://github.com/Arjun1443?tab=repositories) · [Market Intelligence Agent](https://github.com/Arjun1443/Market-Intelligence-AI-Agent) · [LawBot](https://github.com/Arjun1443/Law-Bot)
+[Portfolio](https://portfolio-sandy-gamma-44.vercel.app) · [GitHub](https://github.com/Arjun1443) · [LinkedIn](https://www.linkedin.com/in/nagaanweeshreddy/)
 
 </div>
 
@@ -14,153 +14,96 @@ Building practical AI applications with retrieval, agent workflows, and Python A
 
 ## About me
 
-I develop AI applications and teach Python, machine learning, and full-stack AI development. My work combines application building with the ability to explain technical concepts through practical examples.
+I am an AI developer and technical trainer focused on building practical AI-powered applications and explaining complex technical concepts through hands-on learning. My engineering interests include retrieval-augmented generation (RAG), agentic systems, LLM application development, machine learning, computer vision and full-stack Python applications.
 
-My focus is **Generative AI applications, retrieval-augmented generation (RAG), and agent workflows**. I connect models and data with backend APIs and interactive interfaces, while exploring how to make AI outputs easier to inspect and use.
+I work across the application lifecycle: data preparation, retrieval design, model/API integration, backend services, interactive interfaces, evaluation and deployment. I also bring around three years of experience delivering Python, machine learning, deep learning and Generative AI training.
 
-**Career focus:** AI Engineer and Full-Stack Generative AI Developer roles.
+**Career focus:** AI Engineer, Full-Stack AI/GenAI Developer and ML Engineer.
 
-## Featured projects
+## Featured recent projects
 
-### Vision Transformer Lens — Attention Visualization
-**Purpose:** Inspect how a pretrained Vision Transformer distributes final-layer attention over image patches.
+### Agentic RAG Research Assistant
+A research workflow for paper discovery, PDF question answering and project drafting. Explores page-aware chunking, hybrid BM25 + embedding retrieval, reciprocal-rank fusion, provenance and critic-driven corrective retrieval.
 
-A Streamlit companion app for image uploads, attention extraction, adjustable overlays, and PNG export. It averages final-block CLS-to-patch attention from a pretrained ImageNet ViT and aligns the overlay with the model's center crop.
+**Stack:** Python · RAG · FAISS · Groq · FastAPI  
+[Repository](https://github.com/Arjun1443/Agentic-RAG-Research-Assistant)
 
-**Engineering demonstrated:** PyTorch · timm · forward hooks · image preprocessing · attention visualization · model caching
+### Sentinel — Security Finding to Verified Fix
+An AI-assisted security workflow with exact-commit context, revision comparison, OSV checks, a browser-based assistant and Markdown/SARIF reporting.
 
-**Why it matters:** Makes transformer internals easier to explore visually. Attention maps are exploratory signals, not proof of causal explanation or clinical localization accuracy. The app uses pretrained weights; the accompanying notebook contains separate annotation and IoU experiments.
+**Stack:** JavaScript · Security workflows · OSV · Vercel  
+[Repository](https://github.com/Arjun1443/Sentinel) · [Live demo](https://sentinel-two-chi.vercel.app/)
 
-[**Try the app →**](https://vision-transformers-from-scratch.streamlit.app/) · [View source](https://github.com/Arjun1443/Vision-transformers-from-scratch)
+### Supply Chain Agents
+A multi-agent distributor workflow that extracts supplier email changes, monitors stock risk and prepares reorder recommendations across multiple warehouses.
 
+**Stack:** Python · Agent workflows · Email parsing · Inventory logic  
+[Repository](https://github.com/Arjun1443/Supply-Chain-Agents)
 
-### MoE Routing Lab — Interactive Architecture Explorer
-**Purpose:** Visualize how sparse top-k routing selects experts and combines their outputs.
+### Kiroween — Tombstone
+A dead-link recovery and research application that turns archived web material into searchable, source-linked research cards with dated excerpts.
 
-A Streamlit simulation with adjustable expert counts, active experts per token, token counts, and a reproducible seed. Visitors can inspect routing weights, expert utilization, and downloadable routing data.
+**Stack:** JavaScript · Vercel · Browser extension · Docker  
+[Repository](https://github.com/Arjun1443/Kiroween) · [Live demo](https://kiroween-beta.vercel.app/)
 
-**Engineering demonstrated:** NumPy · top-k selection · softmax normalization · weighted aggregation · interactive visualization
+### AIQUBIX Academy
+An education platform with role-based experiences for students, trainers, senior managers and administrators, covering attendance, batches, learning progress and staff workflows.
 
-**Why it matters:** Makes the sparsity–utilization tradeoff tangible. The app uses synthetic logits and expert outputs; it is an educational simulation, not trained language-model inference. The accompanying study notebook retains its upstream attribution.
+**Stack:** Node.js · MongoDB · React · Vercel  
+[Repository](https://github.com/Arjun1443/Aiqubix) · [Live site](https://aiqubix.vercel.app/)
 
-[**Try the app →**](https://moe-mixtureofexperts.streamlit.app/) · [View source](https://github.com/Arjun1443/MOE-Mixture_of_Experts)
+### English Accent Practice
+A conversational English practice application focused on spoken responses, pronunciation playback and feedback for language learners.
 
-
-### Cinema Discovery — Live Movie Catalog Explorer
-**Purpose:** Browse a movie catalog and discover titles with similar wording.
-
-A deployed Streamlit application using character-level TF–IDF and cosine similarity, with title search, release-year exploration, and ranked similarity results.
-
-**Engineering demonstrated:** Text feature extraction · cosine similarity · catalog data parsing · cached search indexing · interactive Streamlit interfaces
-
-**Why it matters:** Turns a data-science experiment into an accessible discovery tool. This app compares title text; it does not infer plot, genre, or personal taste. The original SVD notebook is a separate experiment requiring ratings data.
-
-[**Try the live app →**](https://netflix-recommendation-engine-06.streamlit.app/) · [View source](https://github.com/Arjun1443/Netflix-Recommendation-Engine)
-
-
-### Digit Recognition Studio — Interactive Neural Network Demo
-**Purpose:** Explore handwritten-digit classification through example predictions and image uploads.
-
-A Streamlit companion app with a compact MLP trained on scikit-learn's 8×8 digits dataset, a held-out evaluation, and per-class probability visualization. This cloud demo is distinct from the TensorFlow/MNIST experiment in the original notebook.
-
-**Engineering demonstrated:** Neural-network classification · preprocessing pipelines · image resizing and normalization · held-out evaluation · Streamlit interfaces
-
-**Why it matters:** Makes a computer-vision experiment accessible to visitors, with model behavior and the limitations of uploaded-image predictions made explicit.
-
-[**Try the app →**](https://hand-written-digit.streamlit.app/) · [View source](https://github.com/Arjun1443/HWD)
-
-
-### Retention Intelligence — Live Churn Classification
-**Purpose:** Explore customer churn patterns and inspect predictions for individual customer scenarios.
-
-A deployed Streamlit application using the included customer dataset, a random-forest classification pipeline, held-out evaluation, a confusion matrix, and class-probability visualization.
-
-**Engineering demonstrated:** pandas · scikit-learn pipelines · categorical encoding · missing-value handling · classification metrics · Streamlit deployment
-
-**Why it matters:** Demonstrates how a classification experiment can become an interactive tool for exploring retention questions. Predictions are educational estimates, not calibrated guarantees or evidence that a retention intervention will work.
-
-[**Try the live app →**](https://customer-churn-classfication.streamlit.app/) · [View source](https://github.com/Arjun1443/Customer-Churn-Classfication)
-
-
-### Insurance Cost Studio — Live ML Application
-**Purpose:** Explore insurance-cost drivers and estimate charges through an interactive regression workflow.
-
-A deployed Streamlit application with data exploration, a reproducible random-forest baseline, held-out evaluation, and scenario predictions using the repository's insurance dataset.
-
-**Engineering demonstrated:** pandas · scikit-learn pipelines · missing-value handling · categorical encoding · model evaluation · Streamlit deployment
-
-**Why it matters:** Turns a notebook experiment into an accessible application where visitors can inspect the data, evaluate the model, and try an input scenario. Estimates describe a learning dataset, not a real insurance quote.
-
-[**Try the live app →**](https://health-insuranceprediction.streamlit.app/) · [View source](https://github.com/Arjun1443/HIP)
-
+**Stack:** React · FastAPI · Speech interfaces  
+[Repository](https://github.com/Arjun1443/-English-Accent-)
 
 ### Market Intelligence AI Agent
-**Purpose:** Bring source collection, retrieval, and report generation into one research workflow.
+A research pipeline combining a FastAPI backend, Streamlit dashboard, Apify source collection and Qdrant retrieval, with local fallback behavior.
 
-A Python application combining a FastAPI backend, a Streamlit dashboard, Apify collection, and Qdrant retrieval. It includes local fallback behavior for exploring the pipeline without external API credentials.
+**Stack:** Python · FastAPI · Streamlit · Apify · Qdrant  
+[Repository](https://github.com/Arjun1443/Market-Intelligence-AI-Agent)
 
-**Engineering demonstrated:** API integration · semantic retrieval · pipeline orchestration · configuration · frontend/backend integration
+## Other selected projects
 
-**Why it matters:** Research workflows need more than a model response: they need collected evidence, searchable context, and a usable way to inspect results. Demo sources are synthetic and are distinguished from live research.
-
-[View project and setup instructions →](https://github.com/Arjun1443/Market-Intelligence-AI-Agent)
-
-### LawBot — Indian Legal Q&A
-**Purpose:** Explore domain-specific question answering using Indian legal material.
-
-A notebook-based project covering legal data preparation, instruction-format datasets, language-model fine-tuning, and retrieval-augmented generation.
-
-**Engineering demonstrated:** Text preprocessing · JSONL dataset preparation · fine-tuning workflows · domain-specific retrieval
-
-**Why it matters:** Specialized question answering benefits from organized domain data and retrievable context. This project explores that workflow as a learning and research prototype; it is not a substitute for professional legal advice.
-
-[Explore the project →](https://github.com/Arjun1443/Law-Bot)
-
-### Data Science AI Tutor
-**Purpose:** Make data science concepts easier to explore through conversational explanations and practical examples.
-
-An educational AI project focused on topic explanations, learning support, and guided exploration of data science and machine learning.
-
-**Skills demonstrated:** AI application design · educational content design · translating technical concepts into accessible explanations
-
-**Why it matters:** Useful learning tools connect an explanation to examples a learner can understand and apply.
-
-[Explore the project →](https://github.com/Arjun1443/Data-Science-AI-Tutor)
-
-### Currency Conversion Studio & Google ADK Experiment
-**Purpose:** Calculate currency conversions transparently and explore agent-based task design.
-
-A Streamlit companion app using Python Decimal arithmetic, a visitor-supplied exchange rate, fee comparison, and downloadable calculation results. The original notebook separately explores Gemini and Google ADK; the calculator does not run that agent or fetch live market rates.
-
-**Engineering demonstrated:** Decimal arithmetic · input validation · interactive forms · CSV exports · Streamlit deployment; Google ADK and Gemini in the notebook experiment
-
-**Why it matters:** Provides an inspectable calculation workflow with explicit assumptions, rather than relying on model-generated rates or arithmetic.
-
-[**Try the app →**](https://ai-currency-conversion-agent-using-app-ad.streamlit.app/) · [View source and notebook](https://github.com/Arjun1443/AI-Currency-Conversion-Agent-using-Google-ADK)
+- **Vision Transformer Lens:** Visual exploration of pretrained ViT CLS-to-patch attention maps. [Source](https://github.com/Arjun1443/Vision-transformers-from-scratch) · [Demo](https://vision-transformers-from-scratch.streamlit.app/)
+- **MoE Routing Lab:** Interactive simulation of sparse top-k expert routing and expert utilization. [Source](https://github.com/Arjun1443/MOE-Mixture_of_Experts) · [Demo](https://moe-mixtureofexperts.streamlit.app/)
+- **Emergency Vehicle Detection:** YOLOv8-based object detection with image and webcam inference workflows.
+- **Customer Churn Classification:** Random Forest classification pipeline with preprocessing and evaluation. [Source](https://github.com/Arjun1443/Customer-Churn-Classfication) · [Demo](https://customer-churn-classfication.streamlit.app/)
+- **LawBot:** Exploration of Indian legal-domain datasets, language-model fine-tuning workflows and retrieval-augmented question answering. [Source](https://github.com/Arjun1443/Law-Bot)
+- **Data Science AI Tutor:** Educational AI project for guided data science and machine-learning explanations. [Source](https://github.com/Arjun1443/Data-Science-AI-Tutor)
 
 ## Technical toolkit
 
 | Area | Technologies and methods |
 | --- | --- |
-| Programming | Python |
-| Generative AI | LLM integration, RAG, semantic search, agent workflows |
-| AI frameworks | LangChain, Google ADK |
-| Backend & interfaces | FastAPI, Streamlit |
-| Retrieval & data | Qdrant, embeddings, JSON/JSONL, text preprocessing |
-| Model development | Machine learning, deep learning, fine-tuning workflows |
-| Development tools | Git, GitHub, Jupyter Notebook, Python virtual environments |
+| Programming | Python, SQL, JavaScript |
+| ML / DL | PyTorch, TensorFlow/Keras, scikit-learn, NumPy, pandas, SciPy, CNNs, Transformers, YOLO |
+| Generative AI | LLM integration, prompt design, embeddings, RAG, hybrid retrieval, reranking, corrective RAG |
+| Agent systems | LangChain, LangGraph, Google ADK, tool calling, multi-agent orchestration |
+| Backend & UI | FastAPI, Flask, Streamlit, React, Node.js, REST APIs |
+| Retrieval & data | FAISS, Qdrant, MongoDB, Supabase, JSON/JSONL |
+| Deployment & tools | Docker, Git, GitHub Actions, Vercel, Render, Jupyter |
 
-## What I bring to a team
+## Experience & credentials
 
-- **Application thinking:** Connecting models, retrieval, APIs, and interfaces into a coherent workflow.
-- **Teaching experience:** Explaining Python and AI concepts through guided exercises and practical projects.
-- **Clear communication:** Making implementation choices and project limitations understandable.
-- **A learning mindset:** Building across data science, language models, and AI application development.
+- **Subject Matter Expert (SME):** April 2026 – Present.
+- **Python / ML Technical Trainer:** Around three years of practical training experience across Python, ML, DL, NLP, GenAI and RAG.
+- **Data Science & Analytics Intern — Zidio Development:** Product pricing analysis and optimization project work.
+- **Azure AI Engineer Associate:** Certification cleared in July 2026.
+- **Education:** M.Tech, Computer Science & Engineering — SRM Institute of Science and Technology, Chennai.
 
-## Current engineering priorities
+## What I bring
 
-- Reproducible setup and clearer project documentation
-- Meaningful tests and automated checks
-- Inspectable outputs and honest evaluation of model behavior
+- Ability to connect models, retrieval, APIs and user interfaces into complete application workflows.
+- Practical understanding of data preparation, model evaluation and reproducible development.
+- Experience explaining Python and AI concepts to learners through hands-on projects.
+- Emphasis on transparent limitations, evidence-backed outputs and maintainable engineering.
 
-Interested in discussing **AI engineering roles, RAG applications, agent systems, or AI education tools**? Explore the repositories above to see my work.
+## Connect
+
+- **LinkedIn:** https://www.linkedin.com/in/nagaanweeshreddy/
+- **Email:** nreddyjanga@gmail.com
+- **GitHub:** https://github.com/Arjun1443
+- **LeetCode:** https://leetcode.com/u/Naga_Anweesh_Reddy/
+- **Portfolio:** https://portfolio-sandy-gamma-44.vercel.app/
